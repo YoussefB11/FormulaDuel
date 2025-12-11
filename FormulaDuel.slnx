@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="FormulaDuel/FormulaDuel.csproj" />
+  <Project Path="MGLibrary/MGLibrary.csproj" Id="e47187bf-5676-4e81-a39a-69e6b769d8c7" />
+</Solution>

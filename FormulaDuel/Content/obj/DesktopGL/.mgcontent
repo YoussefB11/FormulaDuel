@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SourceFileCollection xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Profile>Reach</Profile>
+  <Platform>DesktopGL</Platform>
+  <Config />
+  <SourceFiles>
+    <File>C:/Users/youss/source/repos/main-quest-and-boss-battle-YoussefB11/code/MainQuest1-ClosestToTen/FormulaDuel/Content/BossCar.png</File>
+    <File>C:/Users/youss/source/repos/main-quest-and-boss-battle-YoussefB11/code/MainQuest1-ClosestToTen/FormulaDuel/Content/BossCar2.png</File>
+    <File>C:/Users/youss/source/repos/main-quest-and-boss-battle-YoussefB11/code/MainQuest1-ClosestToTen/FormulaDuel/Content/DRS.mp3</File>
+    <File>C:/Users/youss/source/repos/main-quest-and-boss-battle-YoussefB11/code/MainQuest1-ClosestToTen/FormulaDuel/Content/font.spritefont</File>
+    <File>C:/Users/youss/source/repos/main-quest-and-boss-battle-YoussefB11/code/MainQuest1-ClosestToTen/FormulaDuel/Content/GameLogo.png</File>
+    <File>C:/Users/youss/source/repos/main-quest-and-boss-battle-YoussefB11/code/MainQuest1-ClosestToTen/FormulaDuel/Content/GameSound.mp3</File>
+    <File>C:/Users/youss/source/repos/main-quest-and-boss-battle-YoussefB11/code/MainQuest1-ClosestToTen/FormulaDuel/Content/GameSound2.mp3</File>
+    <File>C:/Users/youss/source/repos/main-quest-and-boss-battle-YoussefB11/code/MainQuest1-ClosestToTen/FormulaDuel/Content/Grass.jpg</File>
+    <File>C:/Users/youss/source/repos/main-quest-and-boss-battle-YoussefB11/code/MainQuest1-ClosestToTen/FormulaDuel/Content/Lap.mp3</File>
+    <File>C:/Users/youss/source/repos/main-quest-and-boss-battle-YoussefB11/code/MainQuest1-ClosestToTen/FormulaDuel/Content/MenuBackground.png</File>
+    <File>C:/Users/youss/source/repos/main-quest-and-boss-battle-YoussefB11/code/MainQuest1-ClosestToTen/FormulaDuel/Content/Pixelfont.spritefont</File>
+    <File>C:/Users/youss/source/repos/main-quest-and-boss-battle-YoussefB11/code/MainQuest1-ClosestToTen/FormulaDuel/Content/PlayerCar.png</File>
+    <File>C:/Users/youss/source/repos/main-quest-and-boss-battle-YoussefB11/code/MainQuest1-ClosestToTen/FormulaDuel/Content/TrackBackground.png</File>
+    <File>C:/Users/youss/source/repos/main-quest-and-boss-battle-YoussefB11/code/MainQuest1-ClosestToTen/FormulaDuel/Content/TrackMask.png</File>
+  </SourceFiles>
+  <DestFiles>
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+  </DestFiles>
+</SourceFileCollection>

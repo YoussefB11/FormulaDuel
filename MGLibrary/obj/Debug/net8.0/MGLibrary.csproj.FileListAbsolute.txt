@@ -1,0 +1,12 @@
+C:\Users\youss\Desktop\FormulaDuel\FormulaDuel\MGLibrary\bin\Debug\net8.0\MGLibrary.deps.json
+C:\Users\youss\Desktop\FormulaDuel\FormulaDuel\MGLibrary\bin\Debug\net8.0\MGLibrary.dll
+C:\Users\youss\Desktop\FormulaDuel\FormulaDuel\MGLibrary\bin\Debug\net8.0\MGLibrary.pdb
+C:\Users\youss\Desktop\FormulaDuel\FormulaDuel\MGLibrary\obj\Debug\net8.0\MGLibrary.csproj.AssemblyReference.cache
+C:\Users\youss\Desktop\FormulaDuel\FormulaDuel\MGLibrary\obj\Debug\net8.0\MGLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\youss\Desktop\FormulaDuel\FormulaDuel\MGLibrary\obj\Debug\net8.0\MGLibrary.AssemblyInfoInputs.cache
+C:\Users\youss\Desktop\FormulaDuel\FormulaDuel\MGLibrary\obj\Debug\net8.0\MGLibrary.AssemblyInfo.cs
+C:\Users\youss\Desktop\FormulaDuel\FormulaDuel\MGLibrary\obj\Debug\net8.0\MGLibrary.csproj.CoreCompileInputs.cache
+C:\Users\youss\Desktop\FormulaDuel\FormulaDuel\MGLibrary\obj\Debug\net8.0\MGLibrary.dll
+C:\Users\youss\Desktop\FormulaDuel\FormulaDuel\MGLibrary\obj\Debug\net8.0\refint\MGLibrary.dll
+C:\Users\youss\Desktop\FormulaDuel\FormulaDuel\MGLibrary\obj\Debug\net8.0\MGLibrary.pdb
+C:\Users\youss\Desktop\FormulaDuel\FormulaDuel\MGLibrary\obj\Debug\net8.0\ref\MGLibrary.dll
